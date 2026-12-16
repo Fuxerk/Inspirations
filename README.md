@@ -2,7 +2,7 @@
 
 一款克制、安静的个人记录应用。把日常写进日记，把计划交给待办，把习惯留在计数里，也把看过的书、影、音、游标记在同一个地方。
 
-使用 Jetpack Compose + Material 3 编写，界面不使用 emoji，所有图标均为 Material 矢量图标。
+使用 Jetpack Compose + Material 3 编写.
 
 ## 截图
 
@@ -25,7 +25,6 @@
 - **计数**：自定义单位、步长与目标，记录每日打卡。
 - **统计**：总计 / 年度 / 月度总览，活跃与连续天数、分布柱状图、53 周热力图、那年今天与随机漫步。
 - **数据与隐私**：内容只保存在本机，支持 ZIP 备份与恢复；回收站保留 30 天；无广告、无内置账号与密钥。
-- **外观**：浅色 / 深色 / 跟随系统，单一强调色 `#2789FD`，液态玻璃悬浮导航栏。
 
 ## 技术栈
 
@@ -45,29 +44,6 @@
 
 Windows 下使用 `gradlew.bat`。首次导入需自行创建 `local.properties` 写入本机 SDK 路径（`sdk.dir=...`），该文件已被 `.gitignore` 忽略。生成的 APK 位于 `app/build/outputs/apk/debug/app-debug.apk`。
 
-## 测试
-
-共 142 个 JVM 单元测试（Robolectric + Compose UI Test）：
-
-| 测试类 | 数量 | 说明 |
-| --- | --- | --- |
-| `AppSmokeTest` | 59 | 界面与交互冒烟测试 |
-| `StatsCalcTest` | 21 | 统计、热力图、那年今天、随机漫步计算 |
-| `DoubanApiTest` | 17 | 豆瓣接口、解析与标记写入 |
-| `MediaDetailScreenTest` | 11 | 书影音游详情、筛选与添加面板 |
-| `MediaDisplayTest` | 9 | 书影音游排序、筛选与联动计数 |
-| `DiaryImageStoreTest` | 6 | 图片 / GIF / 视频导入与清理 |
-| `AutoDiaryLaunchTest` | 5 | 启动时自动写日记 |
-| `AppBackupArchiveTest` | 4 | ZIP 备份导出与恢复 |
-| `AppRepositoryTest` | 4 | 本地数据存取与格式校验 |
-| `TrashBinTest` | 4 | 回收站保留期、恢复与清理 |
-| `TagUsageTest` | 2 | 标签按最近使用排序 |
-
-Backdrop 1.0.2 以 Java 21 字节码发布，JVM 测试需 JDK 21+ 运行时，可通过 `-Pinspirations.testJavaHome=...` 或环境变量 `INSPIRATIONS_TEST_JAVA_HOME` 指定：
-
-```bash
-./gradlew :app:testDebugUnitTest -Pinspirations.testJavaHome=/path/to/jdk21
-```
 
 ## 豆瓣接入
 
