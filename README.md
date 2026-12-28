@@ -4,6 +4,10 @@
 
 使用 Jetpack Compose + Material 3 编写.
 
+<p align="center">
+  <img src="docs/inspirations_promo.png" width="860" alt="Inspirations 宣传图" />
+</p>
+
 ## 截图
 
 <p align="center">
