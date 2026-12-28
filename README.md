@@ -1,4 +1,5 @@
 # Inspirations
+![Uploading inspirations_promo.png…]()
 
 一款克制、安静的个人记录应用。把日常写进日记，把计划交给待办，把习惯留在计数里，也把看过的书、影、音、游标记在同一个地方。
 
